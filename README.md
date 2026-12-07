@@ -2,7 +2,7 @@
 
 ---
 
-<img align="right" src="geek-v3.svg" width="240" alt="Pixel geek daily loop"/>
+<img align="right" src="geek-v2.svg" width="240" alt="Pixel geek daily loop"/>
 
 **👨‍💻 In a Nutshell**
 
