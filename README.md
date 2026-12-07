@@ -2,7 +2,7 @@
 
 ---
 
-## 👨‍💻 Behind the Code
+## 👨‍💻 In a Nutshell
 
 <img align="right" src="terminal.svg" width="240" alt="Pixel geek typing"/>
 
