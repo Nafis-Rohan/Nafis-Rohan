@@ -6,7 +6,7 @@
 
 **👨‍💻 In a Nutshell**
 
-- Backend Software Engineer based in Dhaka, Bangladesh.
+- Software Engineer based in Dhaka, Bangladesh.
 - I build REST APIs and AI-powered apps with RAG and LLMs.
 - Currently at CDIP IT Services Ltd.
 
