@@ -1,4 +1,4 @@
-<p align="center"><img src="banner-v2.svg" width="100%" alt="Nafis Islam Rohan"/></p>
+<p align="center"><img src="banner.svg" width="100%" alt="Nafis Islam Rohan"/></p>
 
 ---
 
