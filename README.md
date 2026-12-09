@@ -17,7 +17,6 @@
 - Exploring cloud technologies.
 
 <br clear="all"/>
-
 **🧰 My Toolbox**
 
 * 🤖 AI:
